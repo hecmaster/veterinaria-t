@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Ejemplo de cómo usar tu propio código CSS mezclado con Tailwind */
+@layer components {
+    .btn-cita {
+        @apply bg-teal-600 text-white font-bold py-3 px-6 rounded-lg 
+               hover:bg-teal-700 transition-all shadow-lg focus:ring-4 focus:ring-teal-300;
+    }
+    
+    .tarjeta-servicio {
+        @apply bg-white p-6 rounded-2xl border-b-4 border-teal-500 shadow-sm 
+               hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2;
+    }
+}
